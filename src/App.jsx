@@ -62,7 +62,7 @@ const content = {
       title: 'Tampilan & Penjelasan Dashboard Kolam Lele',
       subtitle:
         'Antarmuka pemantauan real-time untuk memantau kualitas air, status pompa, grafik riwayat, dan mode operasi sistem.',
-      imageSrc: `${import.meta.env.BASE_URL}blynk-dashboard.jpg`,
+      imageSrc: `${import.meta.env.BASE_URL}blynk-dashboard.jpeg`,
       imageAlt: 'Dashboard Monitoring Kolam Lele Sistem Penguras dan Pengisi Otomatis',
       explanations: [
         {
@@ -248,7 +248,7 @@ const content = {
       title: 'Catfish Pond Dashboard & Explanation',
       subtitle:
         'Real-time monitoring view displaying water parameters, pump status, 24-hour trends, and operation controls.',
-      imageSrc: '/blynk-dashboard.jpg',
+      imageSrc: `${import.meta.env.BASE_URL}blynk-dashboard.jpeg`,
       imageAlt: 'Catfish Pond Automatic Drain & Refill Monitoring Dashboard',
       explanations: [
         {
